@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+cloudpickle==3.1.2
+gplearn==0.4.3
+joblib==1.6.0
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1

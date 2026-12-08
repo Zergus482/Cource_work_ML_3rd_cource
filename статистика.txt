@@ -1,0 +1,154 @@
+======================================================================
+Строк:    46,345,516
+Столбцов: 23
+======================================================================
+
+=== СТОЛБЦЫ И ТИПЫ ===
+cycle                          int32
+source                           str
+org_id                           str
+orgname                          str
+naics3                           str
+naics3_name                      str
+naics_source                     str
+org_assignment_method            str
+org_assignment_confidence        str
+org_llm_consensus                str
+org_llm_rounds               float64
+org_assignment_tier              str
+org_top_realcode                 str
+org_top_realcode_share       float64
+naics_lineage                    str
+nature                           str
+DI                               str
+total_amount                 float64
+recip_id                         str
+recip_name                       str
+recip_party                      str
+recip_seat                       str
+recip_incumbent                  str
+dtype: object
+
+=== ПРОПУСКИ ===
+                           пропусков  доля, %
+org_llm_consensus           44124096    95.21
+org_llm_rounds              44124096    95.21
+org_assignment_confidence   41499320    89.54
+org_assignment_tier         39277900    84.75
+org_top_realcode_share      39277900    84.75
+org_assignment_method       39277900    84.75
+org_top_realcode            39277900    84.75
+org_id                      32294655    69.68
+naics3_name                 30274853    65.32
+naics3                      27766074    59.91
+naics_source                27766074    59.91
+naics_lineage               27766074    59.91
+recip_seat                  21262191    45.88
+recip_incumbent             21260682    45.87
+recip_party                 10349932    22.33
+orgname                      1969522     4.25
+recip_name                       618     0.00
+recip_id                         210     0.00
+source                             0     0.00
+nature                             0     0.00
+DI                                 0     0.00
+total_amount                       0     0.00
+cycle                              0     0.00
+
+Всего пропусков: 487,569,997 (45.74% от всех ячеек)
+
+=== ОБЩАЯ ИНФОРМАЦИЯ ===
+<class 'pandas.DataFrame'>
+RangeIndex: 46345516 entries, 0 to 46345515
+Data columns (total 23 columns):
+ #   Column                     Dtype  
+---  ------                     -----  
+ 0   cycle                      int32  
+ 1   source                     str    
+ 2   org_id                     str    
+ 3   orgname                    str    
+ 4   naics3                     str    
+ 5   naics3_name                str    
+ 6   naics_source               str    
+ 7   org_assignment_method      str    
+ 8   org_assignment_confidence  str    
+ 9   org_llm_consensus          str    
+ 10  org_llm_rounds             float64
+ 11  org_assignment_tier        str    
+ 12  org_top_realcode           str    
+ 13  org_top_realcode_share     float64
+ 14  naics_lineage              str    
+ 15  nature                     str    
+ 16  DI                         str    
+ 17  total_amount               float64
+ 18  recip_id                   str    
+ 19  recip_name                 str    
+ 20  recip_party                str    
+ 21  recip_seat                 str    
+ 22  recip_incumbent            str    
+dtypes: float64(3), int32(1), str(19)
+memory usage: 11.5 GB
+
+=== ЧИСЛОВАЯ СТАТИСТИКА (describe) ===
+                                count   unique  ...       75%           max
+cycle                      46345516.0      NaN  ...      22.0          98.0
+source                       46345516        2  ...       NaN           NaN
+org_id                       14050861    11300  ...       NaN           NaN
+orgname                      44375994  3028306  ...       NaN           NaN
+naics3                       18579442       92  ...       NaN           NaN
+naics3_name                  16070663      284  ...       NaN           NaN
+naics_source                 18579442        3  ...       NaN           NaN
+org_assignment_method         7067616        5  ...       NaN           NaN
+org_assignment_confidence     4846196        3  ...       NaN           NaN
+org_llm_consensus             2221420        3  ...       NaN           NaN
+org_llm_rounds              2221420.0      NaN  ...       1.0           2.0
+org_assignment_tier           7067616        2  ...       NaN           NaN
+org_top_realcode              7067616      348  ...       NaN           NaN
+org_top_realcode_share      7067616.0      NaN  ...  0.991891      1.021083
+naics_lineage                18579442        9  ...       NaN           NaN
+nature                       46345516        6  ...       NaN           NaN
+DI                           46345516        2  ...       NaN           NaN
+total_amount               46345516.0      NaN  ...    1000.0  1086564503.0
+recip_id                     46345306    48197  ...       NaN           NaN
+recip_name                   46344898    34772  ...       NaN           NaN
+recip_party                  35995584        9  ...       NaN           NaN
+recip_seat                   25083325      586  ...       NaN           NaN
+recip_incumbent              25084834        5  ...       NaN           NaN
+
+[23 rows x 11 columns]
+
+=== КАРДИНАЛЬНОСТЬ (число уникальных значений) ===
+orgname                      3028306
+total_amount                   50909
+recip_id                       48197
+recip_name                     34772
+org_id                         11300
+org_top_realcode_share          6476
+recip_seat                       586
+org_top_realcode                 348
+naics3_name                      284
+naics3                            92
+cycle                             17
+naics_lineage                      9
+recip_party                        9
+nature                             6
+recip_incumbent                    5
+org_assignment_method              5
+org_llm_consensus                  3
+org_assignment_confidence          3
+naics_source                       3
+source                             2
+DI                                 2
+org_llm_rounds                     2
+org_assignment_tier                2
+dtype: int64
+
+=== ПЕРВЫЕ 5 СТРОК ===
+   cycle source    org_id  ... recip_party recip_seat recip_incumbent
+0     90  indiv  b79682e3  ...           D                          C
+1     90  indiv  e1274c08  ...           R       NM01               I
+2     90  indiv  cc787d2b  ...           R       MES2               I
+3     90  indiv  9be52480  ...           D       COS1               I
+4     90  indiv  9665fa2d  ...           D       MIS1               I
+
+[5 rows x 23 columns]

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Кэши инструментов
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Локальные файлы системы
+.DS_Store
+Thumbs.db
+
+# Логи прогнозов
+prediction_logs.jsonl
+
+# Пересоздаваемые модели и результаты обучения
+/models/
+/output/
+/visualization/
+
+# Исходный полный датасет не хранить в репозитории
+/contributions_v1001.parquet

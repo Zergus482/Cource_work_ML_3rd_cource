@@ -178,7 +178,7 @@ async def receive_feature(message: Message, state: FSMContext):
 async def main():
     token = get_bot_token()
     if not token:
-        raise RuntimeError("Токен не задан. Создайте telegram_bot/.env с записью BOT_TOKEN=ваш_токен.")
+        raise RuntimeError("Токен не задан.")
     bot = Bot(token=token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
     dispatcher = Dispatcher()
     dispatcher.include_router(router)
